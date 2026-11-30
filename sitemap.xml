@@ -1,44 +1,105 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://sugunmaker.com/</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/claumang_christmas.jpg</image:loc>
+      <image:title>클라우망 크리스마스 수건 스트라이프 코마사 호텔수건 - 수건메이커</image:title>
+      <image:caption>크리스마스 수건 클라우망 스트라이프 코마사 호텔타올 연말 선물세트 및 답례품</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/guylaroche_bear_towel.jpg</image:loc>
+      <image:title>크리스마스 수건 기라로쉬 베어 세면타올 2매세트 선물용 - 수건메이커</image:title>
+      <image:caption>기라로쉬 크리스마스 수건 베어 자수 세면타올 2매 손잡이 선물박스 답례품 세트</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/songwol_winterday_christmas_1.jpg</image:loc>
+      <image:title>송월타올 크리스마스 수건 윈터데이 산타 루돌프 눈사람 항균 150g 타올 - 수건메이커</image:title>
+      <image:caption>송월타월 공식총판 수건메이커 크리스마스 타올 산타 루돌프 눈사람 자수 선물세트</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/christmas_towel_main_set.jpg</image:loc>
+      <image:title>기라로쉬 크리스마스수건 답례품 수건 곰돌이 베어 세면타올 150g - 수건메이커</image:title>
+      <image:caption>어린이집 교회 기업 크리스마스 답례품 수건 기라로쉬 베어 세면타올 선물포장</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/christmas_stripe_2p_box.jpg</image:loc>
+      <image:title>크리스마스 타올 스트라이프 수건 2매세트 투명창 선물박스 - 수건메이커</image:title>
+      <image:caption>클라우망 크리스마스 수건 스트라이프 2P 창박스 연말 단체 선물세트</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/songwol_winterday_christmas_3.jpg</image:loc>
+      <image:title>송월타월 크리스마스 수건 셀프포장 화이트 손잡이박스 답례품 - 수건메이커</image:title>
+      <image:caption>송월 크리스마스 루돌프 눈사람 산타 타올 손잡이박스 연말 송년회 기념수건</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://sugunmaker.com/blog/christmas-towel-gift-guide.html</loc>
-    <lastmod>2026-11-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/claumang_christmas.jpg</image:loc>
+      <image:title>2026 크리스마스 수건 추천 클라우망 스트라이프 코마사 호텔수건</image:title>
+      <image:caption>크리스마스 수건 선물세트 클라우망 스트라이프 호텔타올 6,500원</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/guylaroche_bear_towel.jpg</image:loc>
+      <image:title>크리스마스 수건 기라로쉬 베어 세면타올 2매 선물세트 9,400원</image:title>
+      <image:caption>어린이집 크리스마스 선물 수건 기라로쉬 베어 자수 세면타올 2P 손잡이박스</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/songwol_winterday_christmas_1.jpg</image:loc>
+      <image:title>송월타올 크리스마스 타올 산타 루돌프 눈사람 윈터데이 150g 4,100원</image:title>
+      <image:caption>송월타월 공식총판 수건메이커 크리스마스 수건 답례품 4,100원</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/christmas_towel_main_set.jpg</image:loc>
+      <image:title>기라로쉬 크리스마스수건 답례품 곰돌이 베어 세면타올 150g 4,700원</image:title>
+      <image:caption>크리스마스 답례품 수건 기라로쉬 테디베어 자수 타올 4,700원</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/christmas_stripe_2p_box.jpg</image:loc>
+      <image:title>클라우망 크리스마스 스트라이프 수건 2P 창박스 선물세트 12,900원</image:title>
+      <image:caption>크리스마스 수건 2매세트 투명창 기프트박스 12,900원</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/songwol_winterday_christmas_3.jpg</image:loc>
+      <image:title>송월 크리스마스 루돌프 눈사람 산타 타올 화이트 손잡이박스 세트</image:title>
+      <image:caption>송월타월 크리스마스 수건 연말 송년회 교회 답례품 맞춤 자수</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://sugunmaker.com/blog/sejong-custom-towel-embroidery-guide.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://sugunmaker.com/blog/towel-printing-methods-comparison.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://sugunmaker.com/blog/dust-free-combed-bamboo-supima-guide.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://sugunmaker.com/blog/kids-character-towel-bathrobe-review.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://sugunmaker.com/blog/bathroom-towel-care-replacement-cycle.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
