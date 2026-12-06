@@ -3,74 +3,115 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://sugunmaker.com/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://sugunmaker.com/assets/images/products/claumang_christmas.jpg</image:loc>
-      <image:title>클라우망 크리스마스 수건 스트라이프 코마사 호텔수건 - 수건메이커</image:title>
-      <image:caption>크리스마스 수건 클라우망 스트라이프 코마사 호텔타올 연말 선물세트 및 답례품</image:caption>
+      <image:title>클라우망 크리스마스타올 · 크리스마스 수건 스트라이프 코마사 호텔수건 - 수건메이커</image:title>
+      <image:caption>크리스마스타올 클라우망 스트라이프 코마사 170g 호텔타올 6,500원 연말 선물세트</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://sugunmaker.com/assets/images/products/guylaroche_christmas_bear_2p.jpg</image:loc>
-      <image:title>크리스마스 수건 기라로쉬 베어 세면타올 2매세트 선물용 (9,400원) - 수건메이커</image:title>
-      <image:caption>기라로쉬 크리스마스 수건 베어 자수 세면타올 2매 Merry Christmas 선물박스 답례품 세트</image:caption>
+      <image:title>기라로쉬 베어 크리스마스타올 2p세트 크리스마스 수건 선물용 (9,400원) - 수건메이커</image:title>
+      <image:caption>기라로쉬 베어 크리스마스 타올 2p세트 Merry Christmas 선물박스 9,400원</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://sugunmaker.com/assets/images/products/songwol_winterday_christmas_1.jpg</image:loc>
-      <image:title>송월타올 크리스마스 수건 윈터데이 산타 루돌프 눈사람 항균 150g 타올 - 수건메이커</image:title>
-      <image:caption>송월타월 공식총판 수건메이커 크리스마스 타올 산타 루돌프 눈사람 자수 선물세트</image:caption>
+      <image:loc>https://sugunmaker.com/assets/images/products/christmas_towel_main_set.jpg</image:loc>
+      <image:title>송월타올 크리스마스타올 윈터데이 항균 150g 손잡이 선물박스 (4,100원) - 수건메이커</image:title>
+      <image:caption>송월타올 공식총판 수건메이커 크리스마스타올 윈터데이 150g 손잡이 선물박스 4,100원</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://sugunmaker.com/assets/images/products/guylaroche_bear_towel.jpg</image:loc>
-      <image:title>기라로쉬 크리스마스수건 답례품 수건 곰돌이 베어 세면타올 150g 1매 손잡이 선물포장 (4,700원) - 수건메이커</image:title>
-      <image:caption>어린이집 교회 기업 크리스마스 답례품 수건 기라로쉬 베어 세면타올 1매 손잡이 선물박스</image:caption>
+      <image:title>기라로쉬 크리스마스타올 답례품 베어 세면타올 150g 1P 손잡이박스 (4,700원) - 수건메이커</image:title>
+      <image:caption>어린이집 교회 기업 크리스마스 수건 답례품 기라로쉬 베어 세면타올 1매 손잡이 선물박스 4,700원</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://sugunmaker.com/assets/images/products/christmas_stripe_2p_box.jpg</image:loc>
-      <image:title>크리스마스 타올 스트라이프 수건 2매세트 투명창 선물박스 - 수건메이커</image:title>
-      <image:caption>클라우망 크리스마스 수건 스트라이프 2P 창박스 연말 단체 선물세트</image:caption>
+      <image:title>클라우망 크리스마스타올 스트라이프 수건 2P 투명창 선물세트 (12,900원) - 수건메이커</image:title>
+      <image:caption>클라우망 크리스마스타올 스트라이프 2P 창박스 연말 단체 선물세트 12,900원</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://sugunmaker.com/assets/images/products/songwol_winterday_christmas_3.jpg</image:loc>
-      <image:title>송월타월 크리스마스 수건 셀프포장 화이트 손잡이박스 답례품 - 수건메이커</image:title>
-      <image:caption>송월 크리스마스 루돌프 눈사람 산타 타올 손잡이박스 연말 송년회 기념수건</image:caption>
+      <image:title>송월타올 크리스마스 루돌프 눈사람 산타 단체 자수 답례품 타올세트 - 수건메이커</image:title>
+      <image:caption>송월타올 크리스마스타올 루돌프 눈사람 산타 연말 송년회 단체 자수 답례품</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sugunmaker.com/christmas-towel.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/christmas_towel_main_set.jpg</image:loc>
+      <image:title>송월타올 크리스마스타올 윈터데이 항균 150g 크리스마스 수건 (4,100원) - 수건메이커</image:title>
+      <image:caption>송월타올 크리스마스타올 윈터데이 항균 150g 40x80cm 손잡이 선물박스 4,100원</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/guylaroche_bear_towel.jpg</image:loc>
+      <image:title>기라로쉬 크리스마스타올 베어 크리스마스 수건 150g 1P 손잡이박스 (4,700원) - 수건메이커</image:title>
+      <image:caption>기라로쉬 베어 크리스마스타올 150g 단품 타원 투명창 손잡이 선물박스 4,700원</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/claumang_christmas.jpg</image:loc>
+      <image:title>클라우망 크리스마스타올 스트라이프 코마사 170g 호텔수건 (6,500원) - 수건메이커</image:title>
+      <image:caption>클라우망 크리스마스타올 레드 그린 스트라이프 코마사 호텔수건 6,500원</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/guylaroche_christmas_bear_2p.jpg</image:loc>
+      <image:title>기라로쉬 베어 크리스마스타올 2p세트 크리스마스 수건 선물용 (9,400원) - 수건메이커</image:title>
+      <image:caption>기라로쉬 베어 크리스마스타올 2p세트 Merry Christmas 금박 선물박스 9,400원</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/christmas_stripe_2p_box.jpg</image:loc>
+      <image:title>클라우망 크리스마스타올 스트라이프 2P 투명창 선물세트 (12,900원) - 수건메이커</image:title>
+      <image:caption>클라우망 크리스마스타올 170g 코마사 호텔수건 2매 창박스 선물세트 12,900원</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/songwol_winterday_christmas_2.jpg</image:loc>
+      <image:title>송월타올 크리스마스타올 코마사 원단 자수 디테일 실물 - 수건메이커</image:title>
+      <image:caption>송월타올 크리스마스타올 니트모자 Merry Christmas 리스 루돌프 스웨터 자수 실물</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/songwol_winterday_christmas_3.jpg</image:loc>
+      <image:title>송월타올 크리스마스 루돌프 눈사람 산타 단체 자수 답례품 타올세트 - 수건메이커</image:title>
+      <image:caption>어린이집 교회 기업 연말 송년회 크리스마스타올 단체 컴퓨터 자수 제작</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://sugunmaker.com/blog/christmas-towel-gift-guide.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://sugunmaker.com/assets/images/products/claumang_christmas.jpg</image:loc>
-      <image:title>2026 크리스마스 수건 추천 클라우망 스트라이프 코마사 호텔수건</image:title>
-      <image:caption>크리스마스 수건 선물세트 클라우망 스트라이프 호텔타올 6,500원</image:caption>
+      <image:title>2026 크리스마스타올 추천 클라우망 스트라이프 코마사 호텔수건 (6,500원)</image:title>
+      <image:caption>크리스마스타올 크리스마스 수건 선물세트 클라우망 스트라이프 호텔타올 6,500원</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://sugunmaker.com/assets/images/products/guylaroche_bear_towel.jpg</image:loc>
-      <image:title>크리스마스 수건 기라로쉬 베어 세면타올 2매 선물세트 9,400원</image:title>
-      <image:caption>어린이집 크리스마스 선물 수건 기라로쉬 베어 자수 세면타올 2P 손잡이박스</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://sugunmaker.com/assets/images/products/songwol_winterday_christmas_1.jpg</image:loc>
-      <image:title>송월타올 크리스마스 타올 산타 루돌프 눈사람 윈터데이 150g 4,100원</image:title>
-      <image:caption>송월타월 공식총판 수건메이커 크리스마스 수건 답례품 4,100원</image:caption>
+      <image:loc>https://sugunmaker.com/assets/images/products/guylaroche_christmas_bear_2p.jpg</image:loc>
+      <image:title>기라로쉬 베어 크리스마스타올 2p세트 크리스마스 수건 선물용 (9,400원)</image:title>
+      <image:caption>기라로쉬 베어 크리스마스타올 2p세트 Merry Christmas 선물박스 9,400원</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://sugunmaker.com/assets/images/products/christmas_towel_main_set.jpg</image:loc>
-      <image:title>기라로쉬 크리스마스수건 답례품 곰돌이 베어 세면타올 150g 4,700원</image:title>
-      <image:caption>크리스마스 답례품 수건 기라로쉬 테디베어 자수 타올 4,700원</image:caption>
+      <image:title>송월타올 크리스마스타올 윈터데이 항균 150g 손잡이 선물박스 (4,100원)</image:title>
+      <image:caption>송월타올 공식총판 수건메이커 크리스마스타올 윈터데이 답례품 4,100원</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/guylaroche_bear_towel.jpg</image:loc>
+      <image:title>기라로쉬 크리스마스타올 답례품 곰돌이 베어 세면타올 150g 1P 손잡이박스 (4,700원)</image:title>
+      <image:caption>어린이집 크리스마스 답례품 수건 기라로쉬 테디베어 자수 타올 1P 손잡이박스 4,700원</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://sugunmaker.com/assets/images/products/christmas_stripe_2p_box.jpg</image:loc>
-      <image:title>클라우망 크리스마스 스트라이프 수건 2P 창박스 선물세트 12,900원</image:title>
-      <image:caption>크리스마스 수건 2매세트 투명창 기프트박스 12,900원</image:caption>
+      <image:title>클라우망 크리스마스타올 스트라이프 수건 2P 창박스 선물세트 (12,900원)</image:title>
+      <image:caption>크리스마스타올 크리스마스 수건 2매세트 투명창 기프트박스 12,900원</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://sugunmaker.com/assets/images/products/songwol_winterday_christmas_3.jpg</image:loc>
-      <image:title>송월 크리스마스 루돌프 눈사람 산타 타올 화이트 손잡이박스 세트</image:title>
-      <image:caption>송월타월 크리스마스 수건 연말 송년회 교회 답례품 맞춤 자수</image:caption>
+      <image:title>송월 크리스마스타올 루돌프 눈사람 산타 단체 자수 타올</image:title>
+      <image:caption>송월타올 크리스마스 수건 연말 송년회 교회 답례품 맞춤 자수</image:caption>
     </image:image>
   </url>
   <url>
