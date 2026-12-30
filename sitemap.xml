@@ -3,9 +3,19 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://sugunmaker.com/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/songwol_dorm_embroidery_2.jpg</image:loc>
+      <image:title>송월타올 기숙사 신학기 이름자수 및 최대 10글자 문구 자수 수건 10매 - 수건메이커</image:title>
+      <image:caption>1~3월 주문 1위 송월타올 정품 10매 이름자수·최대 10글자 맞춤 문구 자수 수건</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/songwol_dorm_embroidery_1.jpg</image:loc>
+      <image:title>송월타올 학번 영문 이니셜 문구 자수 기숙사 수건 10매 - 수건메이커</image:title>
+      <image:caption>학번, 동아리명, 응원문구, 영문 이니셜 등 최대 10글자 컴퓨터 자수 인쇄 타월</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://sugunmaker.com/assets/images/logo/logo.jpg</image:loc>
       <image:title>주식회사 수건메이커 (SUGUN MAKER) 공식 로고</image:title>
