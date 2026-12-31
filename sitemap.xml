@@ -3,9 +3,14 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://sugunmaker.com/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://sugunmaker.com/assets/images/products/guylaroche_wooly_loop_towel.jpg</image:loc>
+      <image:title>기라로쉬 울리프렌즈 고리수건 어린이집수건 이름자수 5장세트 (15,900원) - 수건메이커</image:title>
+      <image:caption>신학기 어린이집 유치원 준비물 기라로쉬 울리프렌즈 파스텔 캐릭터 순면 고리수건 이름자수 5장세트</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://sugunmaker.com/assets/images/products/songwol_dorm_embroidery_2.jpg</image:loc>
       <image:title>송월타올 기숙사 신학기 이름자수 및 최대 10글자 문구 자수 수건 10매 - 수건메이커</image:title>
